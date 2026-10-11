@@ -74,3 +74,8 @@ python Pygame_Game_N1.py
 ---
 
 *Archived 2026 · Originally written in 2023*
+
+
+---
+
+<sub>Account history: Magitcian172 → Eye172 (same developer). [Authorship note](AUTHORSHIP.md).</sub>
